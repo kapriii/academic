@@ -1,0 +1,7 @@
+{
+  "name": "academic-skills",
+  "owner": { "name": "academic-skills" },
+  "plugins": [
+    { "name": "academic-skills", "source": "./", "description": "Humanizer, critical thinking, research assistant and citation checker." }
+  ]
+}
